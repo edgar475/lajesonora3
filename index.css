@@ -84,10 +84,15 @@ h1, h2, h3 {
   padding: 40px;
 }
 
-.cartaz-principal h1 {
-font-size: 132px;
-max-width: 9ch;
+.cartaz-principal {
+  background-color: var(--caixa-dagua);
+  color: var(--branco);
+  flex: 2;
+}
 
+.cartaz-principal h1 {
+  font-size: 132px;
+  max-width: 9ch;
 }
 
 .cartaz-lateral {
@@ -120,8 +125,4 @@ max-width: 9ch;
 
 .botao:hover {
   background-color: var(--caixa-dagua);
-}
-
-.cartaz-lateral {
-  align-items: flex-start;
 }
